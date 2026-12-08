@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about IT student Antravius Thomas and get in touch.">
+  <title>About &amp; Contact | Antravius Thomas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Antravius Thomas home">AT<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="projects.html">Projects</a><a class="active" aria-current="page" href="about.html">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">A little about me</p>
+        <h1>Learning, building, and figuring things out.</h1>
+        <p>I'm an IT student who enjoys working with computers, learning how technology operates, and finding ways to solve problems.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <article class="content-panel">
+          <p class="eyebrow">My story</p>
+          <h2>Why I chose information technology</h2>
+          <p>I chose to study information technology because I have always been interested in computers and the way technology makes everyday tasks possible. I enjoy getting hands-on, learning how systems work, and improving when I run into something I do not understand right away.</p>
+          <p>Outside of school, I enjoy playing video games, listening to music, and spending time working with computers. My interest in live sound also gives me another way to learn about technology, especially how audio equipment and digital systems work together.</p>
+          <p>One of my main education goals is to earn my associate's degree. I also want to keep building my coding skills, stay organized, and develop the confidence to take on more challenging technical projects. I know I still have a lot to learn, but every assignment and project gives me another opportunity to improve.</p>
+          <h2>Skills I'm developing</h2>
+          <ul class="skill-list"><li>HTML and CSS</li><li>JavaScript fundamentals</li><li>Basic computer and network troubleshooting</li><li>Problem solving and technical research</li><li>Communication and teamwork</li></ul>
+        </article>
+
+        <aside class="contact-panel">
+          <p class="eyebrow">Contact</p>
+          <h2>Send a message</h2>
+          <p>This demonstration form checks that the required information is entered. It does not send or store messages because this portfolio does not have a form-processing service connected yet.</p>
+          <form id="contact-form">
+            <div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+            <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button class="button" type="submit">Check message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="github-link">GitHub: <a href="https://github.com/antravius45" target="_blank" rel="noopener noreferrer">github.com/antravius45</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span class="current-year">2026</span> Antravius Thomas</p><p>Built as a learning portfolio.</p></div></footer>
+</body>
+</html>
