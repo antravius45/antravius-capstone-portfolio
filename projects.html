@@ -3,89 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Selected coursework and learning projects by IT student Antravius Thomas.">
-  <title>Projects | Antravius Thomas</title>
+  <meta name="description" content="Web development and technology projects by Antravius Thomas.">
+  <title>Antravius Thomas | Projects</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Antravius Thomas home">AT<span>.</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
-      </button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a><a class="active" aria-current="page" href="projects.html">Projects</a><a href="about.html">About &amp; Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">My work</p>
-        <h1>Projects &amp; practice</h1>
-        <p>These examples represent skills I have been developing through class assignments and hands-on interests. They are learning projects, and I plan to keep improving them as I gain experience.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">AT<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a aria-current="page" href="projects.html">Projects</a></li><li><a href="about.html">About / Contact</a></li></ul>
+  </nav></header>
+  <main id="main" class="container page-main">
+    <section class="page-intro"><p class="eyebrow">MY WORK</p><h1>Projects & <span class="accent">Practice.</span></h1><p>These examples represent the skills I'm developing through class assignments and hands-on practice. I plan to keep adding to this page as I learn more.</p></section>
+    <section aria-labelledby="project-list-title">
+      <div class="filter-row"><h2 id="project-list-title">Project gallery</h2><div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        <button class="filter-button" type="button" data-filter="learning" aria-pressed="false">Learning</button>
+      </div></div>
+      <div class="card-grid projects-grid" id="project-grid">
+        <article class="project-card" data-category="web"><div class="project-top"><span class="tag">HTML / CSS</span><span class="project-number">01</span></div><h3>Personal Portfolio Website</h3><p>A multi-page website built to introduce my background, share projects, and make it easy to learn about my goals.</p><p class="project-meta">Skills: semantic HTML, responsive CSS, navigation</p></article>
+        <article class="project-card" data-category="javascript"><div class="project-top"><span class="tag">JavaScript</span><span class="project-number">02</span></div><h3>Interactive Web Exercises</h3><p>Practice exercises using JavaScript fundamentals, including variables, functions, events, and updating page content.</p><p class="project-meta">Skills: DOM, functions, event listeners</p></article>
+        <article class="project-card" data-category="web"><div class="project-top"><span class="tag">HTML</span><span class="project-number">03</span></div><h3>About Me Page</h3><p>A simple page structure focused on presenting information clearly with headings, sections, and accessible links.</p><p class="project-meta">Skills: page structure, links, content hierarchy</p></article>
+        <article class="project-card" data-category="learning"><div class="project-top"><span class="tag">IT Learning</span><span class="project-number">04</span></div><h3>Technology & Troubleshooting</h3><p>Coursework and independent practice that help me understand technology, research problems, and work toward solutions.</p><p class="project-meta">Skills: research, troubleshooting, documentation</p></article>
+        <article class="project-card" data-category="learning"><div class="project-top"><span class="tag">Live Sound</span><span class="project-number">05</span></div><h3>Live Sound Technology Research</h3><p>Research into equipment and technology challenges in live sound engineering, including the role of digital systems.</p><p class="project-meta">Skills: technical research, analysis, communication</p></article>
       </div>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing all projects.</p>
     </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="filter-bar" aria-label="Filter projects">
-          <p class="filter-label">Show projects:</p>
-          <div class="filter-buttons">
-            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web development</button>
-            <button class="filter-button" type="button" data-filter="coding" aria-pressed="false">Coding</button>
-            <button class="filter-button" type="button" data-filter="technology" aria-pressed="false">Technology</button>
-          </div>
-          <p id="filter-status" class="sr-only" aria-live="polite">Showing all projects.</p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card" data-category="web">
-            <div class="project-top"><span class="project-tag">Web development</span><span class="project-index">01</span></div>
-            <h2>Personal About Me Website</h2>
-            <p class="project-meta">HTML · CSS · Responsive design</p>
-            <p>I created a personal webpage to introduce myself as an IT major, share a few interests, and explain some of my school and career goals. The project helped me practice writing HTML content and using CSS to control colors, spacing, and page layout.</p>
-            <h3>What I practiced</h3>
-            <ul><li>Organizing content with headings and sections</li><li>Connecting an external CSS stylesheet</li><li>Making a page easier to read and navigate</li></ul>
-          </article>
-
-          <article class="project-card" data-category="coding">
-            <div class="project-top"><span class="project-tag">Coding</span><span class="project-index">02</span></div>
-            <h2>JavaScript Fundamentals Practice</h2>
-            <p class="project-meta">JavaScript · Logic · Functions</p>
-            <p>In my JavaScript practice, I worked with variables and data types, functions that return values, conditional statements, and loops that work with arrays. These exercises helped me understand how instructions and logic make a webpage interactive.</p>
-            <h3>What I practiced</h3>
-            <ul><li>Storing and working with information</li><li>Writing reusable functions</li><li>Using conditions and loops to solve problems</li></ul>
-          </article>
-
-          <article class="project-card" data-category="technology">
-            <div class="project-top"><span class="project-tag">Technology</span><span class="project-index">03</span></div>
-            <h2>Live Sound Engineering Research</h2>
-            <p class="project-meta">Audio systems · Research · Troubleshooting</p>
-            <p>I researched the live sound engineering community and challenges that can come from using outdated equipment. This topic connects with my interest in mixers, stage setups, and how equipment works together to deliver clear sound during an event.</p>
-            <h3>What I explored</h3>
-            <ul><li>How audio engineers and technicians work together</li><li>How equipment affects reliability and sound quality</li><li>Why training and system upgrades matter</li></ul>
-          </article>
-
-          <article class="project-card" data-category="technology">
-            <div class="project-top"><span class="project-tag">Technology</span><span class="project-index">04</span></div>
-            <h2>Command Line Fundamentals</h2>
-            <p class="project-meta">Windows Command Prompt · Networking basics</p>
-            <p>I practiced using Windows Command Prompt tools to learn more about a computer and its network connection. Commands such as <code>ipconfig</code>, <code>ping</code>, <code>tracert</code>, and <code>hostname</code> introduced me to basic system and network troubleshooting.</p>
-            <h3>What I practiced</h3>
-            <ul><li>Checking network configuration</li><li>Testing connectivity to a website</li><li>Reading command-line results to investigate problems</li></ul>
-          </article>
-        </div>
-        <p class="empty-state" id="empty-state" hidden>No projects match this filter.</p>
-      </div>
-    </section>
+    <section class="note-panel"><p class="eyebrow">GROWTH IN PROGRESS</p><h2>What I'm learning from these projects</h2><p>Working on these projects has helped me get more comfortable with coding, organizing files, and figuring things out when something does not work the first time. I know I still have more to learn, but I can see my progress when I look back at where I started.</p></section>
   </main>
-
-  <footer class="site-footer"><div class="container footer-inner"><p>© <span class="current-year">2026</span> Antravius Thomas</p><p>Built as a learning portfolio.</p></div></footer>
+  <footer class="footer"><div class="container footer-inner"><span>© <span class="year"></span> Antravius Thomas</span><span>Personal IT Portfolio</span></div></footer>
 </body>
 </html>

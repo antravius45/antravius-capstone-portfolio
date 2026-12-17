@@ -3,63 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn about IT student Antravius Thomas and get in touch.">
-  <title>About &amp; Contact | Antravius Thomas</title>
+  <meta name="description" content="About Antravius Thomas and contact information.">
+  <title>Antravius Thomas | About & Contact</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Antravius Thomas home">AT<span>.</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
-      </button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a><a href="projects.html">Projects</a><a class="active" aria-current="page" href="about.html">About &amp; Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">A little about me</p>
-        <h1>Learning, building, and figuring things out.</h1>
-        <p>I'm an IT student who enjoys working with computers, learning how technology operates, and finding ways to solve problems.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container about-grid">
-        <article class="content-panel">
-          <p class="eyebrow">My story</p>
-          <h2>Why I chose information technology</h2>
-          <p>I chose to study information technology because I have always been interested in computers and the way technology makes everyday tasks possible. I enjoy getting hands-on, learning how systems work, and improving when I run into something I do not understand right away.</p>
-          <p>Outside of school, I enjoy playing video games, listening to music, and spending time working with computers. My interest in live sound also gives me another way to learn about technology, especially how audio equipment and digital systems work together.</p>
-          <p>One of my main education goals is to earn my associate's degree. I also want to keep building my coding skills, stay organized, and develop the confidence to take on more challenging technical projects. I know I still have a lot to learn, but every assignment and project gives me another opportunity to improve.</p>
-          <h2>Skills I'm developing</h2>
-          <ul class="skill-list"><li>HTML and CSS</li><li>JavaScript fundamentals</li><li>Basic computer and network troubleshooting</li><li>Problem solving and technical research</li><li>Communication and teamwork</li></ul>
-        </article>
-
-        <aside class="contact-panel">
-          <p class="eyebrow">Contact</p>
-          <h2>Send a message</h2>
-          <p>This demonstration form checks that the required information is entered. It does not send or store messages because this portfolio does not have a form-processing service connected yet.</p>
-          <form id="contact-form">
-            <div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
-            <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-            <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
-            <button class="button" type="submit">Check message</button>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-          </form>
-          <p class="github-link">GitHub: <a href="https://github.com/antravius45" target="_blank" rel="noopener noreferrer">github.com/antravius45</a></p>
-        </aside>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">AT<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a aria-current="page" href="about.html">About / Contact</a></li></ul>
+  </nav></header>
+  <main id="main" class="container page-main">
+    <section class="page-intro"><p class="eyebrow">A LITTLE ABOUT ME</p><h1>My path into <span class="accent">technology.</span></h1><p>I'm an IT student who enjoys learning how technology works and finding ways to solve problems.</p></section>
+    <section class="about-layout">
+      <article class="about-copy">
+        <h2>About me</h2>
+        <p>I'm working toward my associate degree and building a foundation for a future career in the technology field. As a student, I've been learning how to create web pages, use online development tools, and troubleshoot issues when my code does not work the way I expected.</p>
+        <p>I'm also interested in live sound engineering. Working around audio equipment has made me curious about how technology connects different systems and how important it is for equipment to work reliably.</p>
+        <p>One thing I'm focused on is continuing to improve my coding skills and becoming more confident taking on new technical challenges. I know that getting better takes practice, patience, and being willing to learn from mistakes.</p>
+        <h2>Skills I'm developing</h2>
+        <ul class="skill-list"><li>HTML & semantic structure</li><li>CSS & responsive layouts</li><li>JavaScript fundamentals</li><li>Technical troubleshooting</li><li>Research and documentation</li><li>Communication and teamwork</li></ul>
+      </article>
+      <aside class="contact-card" aria-labelledby="contact-heading">
+        <p class="eyebrow">GET IN TOUCH</p><h2 id="contact-heading">Contact me</h2>
+        <p>Use the form to draft a message. This portfolio demo checks the required fields in your browser; it does not send or store messages.</p>
+        <form id="contact-form" novalidate>
+          <div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2"><small class="error" id="name-error"></small></div>
+          <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required><small class="error" id="email-error"></small></div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="4" required minlength="10"></textarea><small class="error" id="message-error"></small></div>
+          <button class="button primary full" type="submit">Check message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
     </section>
   </main>
-
-  <footer class="site-footer"><div class="container footer-inner"><p>© <span class="current-year">2026</span> Antravius Thomas</p><p>Built as a learning portfolio.</p></div></footer>
+  <footer class="footer"><div class="container footer-inner"><span>© <span class="year"></span> Antravius Thomas</span><span>Personal IT Portfolio</span></div></footer>
 </body>
 </html>
